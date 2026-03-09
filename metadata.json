@@ -1,0 +1,5 @@
+{
+  "name": "Inazuma Roulette",
+  "description": "A roulette app to randomly select characters from Inazuma Eleven.",
+  "requestFramePermissions": []
+}
